@@ -7,7 +7,7 @@ Style guide for Granite Cookbook recipes.
 
 ## General Recipe Structure
 1. Title
-1. Preamble motivating the recipe.
+1. Introduction motivating the recipe.
 1. Model Setup
 1. Pip installs
 1. Imports
@@ -15,3 +15,4 @@ Style guide for Granite Cookbook recipes.
 1. Data Prep
 1. Model Setup
 1. Model Execution
+1. Useful Links?
