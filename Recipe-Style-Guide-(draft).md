@@ -6,12 +6,12 @@ Style guide for Granite Cookbook recipes.
 * H3 (`###`): The title of a code block. Follow this with a plaintext description of the code.
 
 ## General Recipe Structure
-* Title
-* Preamble motivating the recipe.
-* Model Setup
-* Pip installs
-* Imports
-* Data Acquisition
-* Data Prep
-* Model Setup
-* Model Execution
+1. Title
+1. Preamble motivating the recipe.
+1. Model Setup
+1. Pip installs
+1. Imports
+1. Data Acquisition
+1. Data Prep
+1. Model Setup
+1. Model Execution
